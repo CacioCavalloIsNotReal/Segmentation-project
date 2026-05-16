@@ -4,3 +4,4 @@ tensorflow[and-cuda]
 pydot
 opencv-python
 tqdm
+segmentation_models_pytorch
