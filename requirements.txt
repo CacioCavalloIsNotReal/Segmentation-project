@@ -1,0 +1,6 @@
+numpy
+matplotlib
+tensorflow[and-cuda]
+pydot
+opencv-python
+tqdm
